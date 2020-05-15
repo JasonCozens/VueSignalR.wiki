@@ -1,1 +1,1 @@
-# 1. Creating a Vue Plugin with Augmented Variables
+# 1. Creating a Vue Plugin with Augmented Types
