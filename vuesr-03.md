@@ -84,3 +84,50 @@ export default class SignalROptions {
   }
 }
 ```
+
+### chat-hub-connection.ts
+
+``` typescript
+import _Vue from 'vue';
+import { HubConnection, HubConnectionBuilder } from '@microsoft/signalr';
+import SignalROptions from './signalr-options';
+
+export default class ChatHubConnection {
+  static install(Vue: typeof _Vue, options: SignalROptions): void {
+    console.log('Installing SignalRConnection.');
+    console.log(options);
+
+    Vue.$chatHubConnection = new HubConnectionBuilder()
+      .withUrl(options.hubUrl)
+      .build();
+  }
+}
+```
+
+### main.ts
+
+``` typescript
+import Vue from 'vue';
+import App from './App.vue';
+import ChatHubConnection from './plugin/chat-hub-connection';
+import SignalROptions from './plugin/signalr-options';
+
+Vue.config.productionTip = false;
+
+Vue.use(ChatHubConnection, new SignalROptions('/chat'));
+
+new Vue({
+  render: (h) => h(App),
+}).$mount('#app');
+```
+
+### App.Vue
+
+``` typescript
+<script>
+. . .
+export default class App extends Vue {
+  public chatHubConnection = Vue.$chatHubConnection;
+}
+</script>
+```
