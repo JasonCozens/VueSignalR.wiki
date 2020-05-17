@@ -131,3 +131,5 @@ export default class App extends Vue {
 }
 </script>
 ```
+
+Start the App and check the connection in the Vue debugger.
