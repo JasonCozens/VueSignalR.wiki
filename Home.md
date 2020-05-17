@@ -2,5 +2,5 @@
 
 * [Tutorial 1](vuesr-01) - Creating a Vue Plugin with Augmented Types
 * [Tutorial 2](vuesr-02) - Integrating Vue and ASP.NET Core
-* [Tutorial 3](vuesr-03) - Bootstrap-Vue
-* [Tutorial 4](vuesr-04) - SignalR and Vue
+* [Tutorial 3](vuesr-03) - Adding SignalR
+* [Tutorial 4](vuesr-04) - Bootstrap-Vue
