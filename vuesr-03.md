@@ -52,3 +52,7 @@ namespace VueSignalR.Hubs
 ### Start the project
 
 ## Client Side
+
+``` powershell
+npm install @microsoft/signalr
+```
