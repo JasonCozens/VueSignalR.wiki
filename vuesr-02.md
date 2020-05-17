@@ -88,3 +88,5 @@ d-----       15/05/2020     19:07                Properties
 ### Start the Visual Studio Project
 
 You are now in a position to run your project from visual studio. Doing this will start the Vue application with the same host as the Visual Studio application.
+
+NOTE: You might need to run this using http rather than https.
