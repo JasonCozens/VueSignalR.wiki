@@ -56,3 +56,31 @@ namespace VueSignalR.Hubs
 ``` powershell
 npm install @microsoft/signalr
 ```
+
+### hub-connections.d.ts
+
+``` typescript
+import Vue from 'vue'
+import { HubConnection } from '@microsoft/signalr';
+
+### hub-connections.d.ts
+
+declare module 'vue/types/vue' {
+
+  interface VueConstructor {
+    $chatHubConnection: HubConnection;
+  }
+}
+```
+
+### signalr-options.ts
+
+``` typescript
+export default class SignalROptions {
+  public hubUrl!: string;
+
+  constructor(hubUrl: string) {
+    this.hubUrl = hubUrl;
+  }
+}
+```
