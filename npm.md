@@ -1,5 +1,7 @@
 # Building a Distribution
 
+To build for production:
+
 ``` npm
 npm run build
 ```
